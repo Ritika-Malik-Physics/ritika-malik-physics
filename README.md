@@ -61,11 +61,11 @@ A complete list of publications, conference contributions, and research activiti
 
 **Microscopy and imaging techniques:** Digital holographic microscopy (DHM), quantitative phase imaging, brightfield and fluorescence microscopy, microfluidic holographic cytometry and single-molecule tracking.
 
-**Numerical methods and data analysis:** Fourier optics, holography, statistical optics, PCA, kernel PCA, Gaussian mixture models and mathematical modelling.
+**Numerical methods and data analysis:** Fourier optics, holography, statistical optics, PCA, kernel PCA, Gaussian mixture models and mathematical modeling.
 
 **Programming and computational tools:** MATLAB, GNU Octave, Python, Jupyter Notebook, ImageJ, GNUplot, Bash, high-performance computing (HPC) and LaTeX.
 
-## Find me## Connect with me
+## Find me
 
 - **Research website:** [ritika-malik-physics.github.io](https://ritika-malik-physics.github.io/)
 - **GitHub:** [github.com/ritika-malik-physics](https://github.com/ritika-malik-physics)
