@@ -1,31 +1,29 @@
-# Ritika Malik
+# Greetings! I'm Ritika Malik
 
-**Computational Imaging | Optical Engineering | Image Reconstruction**
+**Computational Imaging | Optical Imaging Systems | Image Reconstruction**
 
-*PhD in Computational Imaging, Department of Physics, IIT Delhi*
+*PhD in Computational Imaging (2025), Department of Physics, IIT Delhi*
 
-![Ritika Malik](assets/profile.jpg)
-
-[Research Website](https://ritika-malik-physics.github.io/) · [GitHub](https://github.com/ritika-malik-physics)
-
+[Research Website](https://ritika-malik-physics.github.io/) · [GitHub](https://github.com/ritika-malik-physics)  · [LinkedIn](https://www.linkedin.com/in/ritika-malik-iitd/)**
 ---
 
 ## About
 
 I am a computational imaging researcher with a PhD from the **Department of Physics, Indian Institute of Technology Delhi**. My research explores the joint design of optical systems and computational methods to improve the information captured by imaging systems.
 
-My doctoral work focused on extending the field of view of a camera through **point-spread-function (PSF) engineering** and computational reconstruction. By encoding information from beyond the conventional sensor boundary into the recorded measurement, the approach enables recovery of an extended field of view from a single-shot acquisition.
+My doctoral thesis, “Computational Camera with an Extended Field of View: Demonstration of a Novel System Concept with Information-Efficient Design,” investigates the joint design of optical hardware and computational algorithms to enhance the information capacity of imaging systems. Through PSF engineering and computational reconstruction, we demonstrated a twofold increase in field of view in single-shot imaging while retaining native resolution. 
 
-I am interested in imaging systems that connect optical design, mathematical modelling, experimental implementation and computational image recovery.
 
 ## Research interests
 
 - Computational imaging and computational microscopy
 - Point-spread-function engineering
-- Extended-field-of-view imaging
 - Inverse problems and computational reconstruction
+- Compressive sensing and deep learning 
 - Quantitative phase imaging and digital holographic microscopy
+- Fluorescence imaging
 - Optical system design and experimental imaging
+  
 
 ## Selected research projects
 
@@ -41,7 +39,7 @@ Computational methods for quantitative phase imaging of unstained cells, includi
 
 ### Autofocusing in digital holographic microscopy
 
-Computational approaches for identifying the best-focus plane in digital holographic microscopy.
+A Practical Approach to Best-Focus Plane Identification for Hologram-Plane Image Acquisition in Digital Holographic Microscopy
 
 For further details, see my [research website](https://ritika-malik-physics.github.io/).
 
@@ -57,13 +55,19 @@ A complete list of publications, conference contributions, and research activiti
 
 ## Technical areas
 
-**Optics and experiments:** PSF engineering, wavefront manipulation, spatial light modulators, optical alignment and imaging-system characterisation.
+**Optical system design and experimental optics:** Optical system design, 4f optical configurations, Köhler illumination, point-spread-function (PSF) engineering, wavefront manipulation, spatial light modulators (SLMs), optical calibration and experimental validation.
 
-**Computational methods:** MATLAB, Python, inverse problems, optimisation-based reconstruction, accelerated gradient methods and proximal regularisation.
+**Computational imaging and reconstruction:** Forward imaging models, inverse problems, optimization-based image reconstruction, numerical optimization, image processing and quantitative image analysis.
 
-**Imaging:** Computational imaging, digital holographic microscopy, quantitative phase imaging and fluorescence imaging.
+**Microscopy and imaging techniques:** Digital holographic microscopy (DHM), quantitative phase imaging, brightfield and fluorescence microscopy, microfluidic holographic cytometry and single-molecule tracking.
 
-## Find me
+**Numerical methods and data analysis:** Fourier optics, holography, statistical optics, PCA, kernel PCA, Gaussian mixture models and mathematical modelling.
+
+**Programming and computational tools:** MATLAB, GNU Octave, Python, Jupyter Notebook, ImageJ, GNUplot, Bash, high-performance computing (HPC) and LaTeX.
+
+## Find me## Connect with me
 
 - **Research website:** [ritika-malik-physics.github.io](https://ritika-malik-physics.github.io/)
 - **GitHub:** [github.com/ritika-malik-physics](https://github.com/ritika-malik-physics)
+- **LinkedIn:** [linkedin.com/in/ritika-malik-iitd](https://www.linkedin.com/in/ritika-malik-iitd/)
+
