@@ -4,7 +4,7 @@
 
 *PhD in Computational Imaging (2025), Department of Physics, IIT Delhi*
 
-[Research Website](https://ritika-malik-physics.github.io/) · [GitHub](https://github.com/ritika-malik-physics)  · [LinkedIn](https://www.linkedin.com/in/ritika-malik-iitd/)**
+[Research Website](https://ritika-malik-physics.github.io/) · [GitHub](https://github.com/ritika-malik-physics)  · [LinkedIn](https://www.linkedin.com/in/ritika-malik-iitd/)
 ---
 
 ## About
